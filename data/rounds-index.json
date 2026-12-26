@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-12-26T21:50:00.799Z",
+  "rounds": {
+    "V75": [
+      {
+        "id": "V75_2026-12-26_5_5",
+        "gameType": "V75",
+        "date": "2026-12-26",
+        "startTime": "15:00",
+        "scheduledStartTime": "2026-12-26T15:00:00+01:00",
+        "track": "Solvalla",
+        "status": "finished",
+        "hasStartlist": true
+      },
+      {
+        "id": "V75_2026-12-27_32_5",
+        "gameType": "V75",
+        "date": "2026-12-27",
+        "startTime": "15:00",
+        "scheduledStartTime": "2026-12-27T15:00:00+01:00",
+        "track": "Örebro",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "V75_2026-12-28_82_3",
+        "gameType": "V75",
+        "date": "2026-12-28",
+        "startTime": "19:30",
+        "scheduledStartTime": "2026-12-28T19:30:00+01:00",
+        "track": "Jarlsberg",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "V75_2026-12-29_54_5",
+        "gameType": "V75",
+        "date": "2026-12-29",
+        "startTime": "19:30",
+        "scheduledStartTime": "2026-12-29T19:30:00+01:00",
+        "track": "Ålborg",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "V75_2026-12-30_78_3",
+        "gameType": "V75",
+        "date": "2026-12-30",
+        "startTime": "19:30",
+        "scheduledStartTime": "2026-12-30T19:30:00+01:00",
+        "track": "Bjerke",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "V75_2026-12-31_8_5",
+        "gameType": "V75",
+        "date": "2026-12-31",
+        "startTime": "15:00",
+        "scheduledStartTime": "2026-12-31T15:00:00+01:00",
+        "track": "Axevalla",
+        "status": "upcoming",
+        "hasStartlist": true
+      }
+    ],
+    "V86": [
+      {
+        "id": "V86_2026-12-16_40_1",
+        "gameType": "V86",
+        "date": "2026-12-16",
+        "startTime": "20:31",
+        "scheduledStartTime": "2026-12-16T20:30:00+01:00",
+        "track": "Bjerke / Solvalla",
+        "status": "finished",
+        "jackpotAmount": 13000000,
+        "hasStartlist": true
+      }
+    ],
+    "V64": [
+      {
+        "id": "V64_2026-12-24_54_1",
+        "gameType": "V64",
+        "date": "2026-12-24",
+        "startTime": "11:01",
+        "scheduledStartTime": "2026-12-24T11:00:00+01:00",
+        "track": "Skive",
+        "status": "finished",
+        "hasStartlist": true
+      }
+    ],
+    "GS75": [
+      {
+        "id": "GS75_2026-12-20_16_4",
+        "gameType": "GS75",
+        "date": "2026-12-20",
+        "startTime": "15:01",
+        "scheduledStartTime": "2026-12-20T15:00:00+01:00",
+        "track": "Gävle",
+        "status": "finished",
+        "hasStartlist": true
+      }
+    ],
+    "TOP7": [
+      {
+        "id": "top7_2026-12-26_5_9",
+        "gameType": "TOP7",
+        "date": "2026-12-26",
+        "startTime": "16:32",
+        "scheduledStartTime": "2026-12-26T16:30:00+01:00",
+        "track": "Solvalla",
+        "status": "finished",
+        "jackpotAmount": 620047,
+        "hasStartlist": true
+      },
+      {
+        "id": "top7_2026-12-27_32_9",
+        "gameType": "TOP7",
+        "date": "2026-12-27",
+        "startTime": "16:30",
+        "scheduledStartTime": "2026-12-27T16:30:00+01:00",
+        "track": "Örebro",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "top7_2026-12-28_82_7",
+        "gameType": "TOP7",
+        "date": "2026-12-28",
+        "startTime": "21:00",
+        "scheduledStartTime": "2026-12-28T21:00:00+01:00",
+        "track": "Jarlsberg",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "top7_2026-12-29_54_9",
+        "gameType": "TOP7",
+        "date": "2026-12-29",
+        "startTime": "21:00",
+        "scheduledStartTime": "2026-12-29T21:00:00+01:00",
+        "track": "Ålborg",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "top7_2026-12-30_78_7",
+        "gameType": "TOP7",
+        "date": "2026-12-30",
+        "startTime": "21:00",
+        "scheduledStartTime": "2026-12-30T21:00:00+01:00",
+        "track": "Bjerke",
+        "status": "bettable",
+        "hasStartlist": true
+      },
+      {
+        "id": "top7_2026-12-31_8_9",
+        "gameType": "TOP7",
+        "date": "2026-12-31",
+        "startTime": "16:30",
+        "scheduledStartTime": "2026-12-31T16:30:00+01:00",
+        "track": "Axevalla",
+        "status": "upcoming",
+        "hasStartlist": true
+      }
+    ]
+  }
+}
