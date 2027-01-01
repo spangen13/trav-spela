@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2027-01-01T22:15:50.561Z",
+  "rounds": {
+    "V75": [
+      {
+        "id": "V75_2027-01-02_23_5",
+        "gameType": "V75",
+        "date": "2027-01-02",
+        "startTime": "15:00",
+        "scheduledStartTime": "2027-01-02T15:00:00+01:00",
+        "track": "Romme",
+        "status": "bettable",
+        "hasStartlist": true
+      }
+    ],
+    "V86": [
+      {
+        "id": "V86_2027-01-06_40_1",
+        "gameType": "V86",
+        "date": "2027-01-06",
+        "startTime": "20:30",
+        "scheduledStartTime": "2027-01-06T20:30:00+01:00",
+        "track": "Bjerke / Solvalla",
+        "status": "bettable",
+        "hasStartlist": true
+      }
+    ],
+    "V64": [
+      {
+        "id": "V64_2027-01-01_82_3",
+        "gameType": "V64",
+        "date": "2027-01-01",
+        "startTime": "19:31",
+        "scheduledStartTime": "2027-01-01T19:30:00+01:00",
+        "track": "Jarlsberg",
+        "status": "finished",
+        "jackpotAmount": 2000000,
+        "hasStartlist": true
+      },
+      {
+        "id": "V64_2027-01-04_15_4",
+        "gameType": "V64",
+        "date": "2027-01-04",
+        "startTime": "19:30",
+        "scheduledStartTime": "2027-01-04T19:30:00+01:00",
+        "track": "Färjestad",
+        "status": "bettable",
+        "jackpotAmount": 5500000,
+        "hasStartlist": true
+      },
+      {
+        "id": "V64_2027-01-05_14_4",
+        "gameType": "V64",
+        "date": "2027-01-05",
+        "startTime": "19:30",
+        "scheduledStartTime": "2027-01-05T19:30:00+01:00",
+        "track": "Eskilstuna",
+        "status": "bettable",
+        "hasStartlist": true
+      }
+    ],
+    "GS75": [
+      {
+        "id": "GS75_2027-01-01_19_4",
+        "gameType": "GS75",
+        "date": "2027-01-01",
+        "startTime": "15:01",
+        "scheduledStartTime": "2027-01-01T15:00:00+01:00",
+        "track": "Kalmar",
+        "status": "finished",
+        "jackpotAmount": 4536459,
+        "hasStartlist": true
+      },
+      {
+        "id": "GS75_2027-01-03_9_4",
+        "gameType": "GS75",
+        "date": "2027-01-03",
+        "startTime": "15:00",
+        "scheduledStartTime": "2027-01-03T15:00:00+01:00",
+        "track": "Bergsåker",
+        "status": "bettable",
+        "jackpotAmount": 5788072,
+        "hasStartlist": true
+      }
+    ],
+    "TOP7": [
+      {
+        "id": "top7_2027-01-02_23_9",
+        "gameType": "TOP7",
+        "date": "2027-01-02",
+        "startTime": "16:30",
+        "scheduledStartTime": "2027-01-02T16:30:00+01:00",
+        "track": "Romme",
+        "status": "bettable",
+        "hasStartlist": true
+      }
+    ]
+  }
+}
